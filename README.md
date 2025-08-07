@@ -1,75 +1,64 @@
-# Nuxt Minimal Starter
+```
+__        __   _                          
+\ \      / /__| |__   ___ _ __ _ __ _   _ 
+ \ \ /\ / / _ \ '_ \ / _ \ '__| '__| | | |
+  \ V  V /  __/ |_) |  __/ |  | |  | |_| |
+   \_/\_/ \___|_.__/ \___|_|  |_|   \__, |
+                                    |___/ 
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
-
-## Setup
-
-Make sure to install dependencies:
-
-```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
+      W E B E R R Y   W E B S I T E             
 ```
 
-## Development Server
+A modern, statically generated website built with Nuxt 3, powered by Yarn Plug’n’Play, 
+and deployed to Cloudflare Pages.
 
-Start the development server on `http://localhost:3000`:
+Maintained by the team at **Weberry**, a digital solutions company.
+
+---
+
+## 🛠️ Setup
+
+Install dependencies using **Yarn**:
 
 ```bash
-# npm
-npm run dev
+yarn install --immutable
+```
 
-# pnpm
-pnpm dev
+## 🚀 Development
+Start the local development server:
 
-# yarn
+```bash
 yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+## 🏗️ Production
 
-Build the application for production:
+Build the static site for production:
 
 ```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+yarn generate
 ```
 
-Locally preview production build:
+## 📦 Deployment
+
+Deployment is handled via GitHub Actions and Cloudflare Pages.
+
+You can deploy manually using the Wrangler CLI:
 
 ```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
+yarn wrangler pages deploy .output/public
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## 🧾 Tech Stack
+
+  - Nuxt 3
+  - Tailwind CSS
+  - Yarn PnP
+  - Cloudflare Pages
+  - Wrangler CLI
+
+## 💡 About Weberry
+
+Weberry builds tailored digital solutions for modern businesses from web development to scalable cloud infrastructure.
+
+Learn more at: [weberry.com.au](https://weberry.com.au)
