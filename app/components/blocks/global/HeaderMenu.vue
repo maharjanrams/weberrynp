@@ -120,7 +120,7 @@
                                                 class="bg-gradient-to-br from-purple-9 to-indigo-9 flex h-full w-full select-none flex-col justify-end rounded-lg p-[25px] no-underline outline-none focus:shadow-[0_0_0_2px] focus:shadow-purple-berry"
                                                 href="/#contact"
                                             >
-                                                <NuxtImg
+                                                <img
                                                     class="w-50 h-50 object-cover shadow-lg"
                                                     src="/contact-maps.png"
                                                     alt="weBerry Maps"
