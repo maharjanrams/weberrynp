@@ -122,7 +122,7 @@
                                             >
                                                 <NuxtImg
                                                     class="w-50 h-50 object-cover shadow-lg"
-                                                    src="/maps.png"
+                                                    src="/contact-maps.png"
                                                     alt="weBerry Maps"
                                                 />
                                                 <div class="mt-4 mb-[7px] text-[18px] font-medium leading-[1.2] text-white">Our offices</div>
