@@ -18,7 +18,7 @@
             <img
               :src="logo.src"
               :alt="logo.alt"
-              class="max-h-16 w-full object-contain filter grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+              class="w-20 h-20 object-contain transition-all duration-300"
             />
           </div>
         </Slide>
@@ -48,11 +48,9 @@
     { src: "/techstack/python.png", alt: "Python" },
     { src: "/techstack/vuejs.png", alt: "Vue.js" },
     { src: "/techstack/nuxtjs.png", alt: "Nuxt.js" },
-    { src: "/techstack/reactjs.png", alt: "React.js" },
+    { src: "/techstack/react.png", alt: "React.js" },
     { src: "/techstack/nextjs.png", alt: "Next.js" },
-    { src: "/techstack/reactnative.png", alt: "React Native" },
     { src: "/techstack/javascript.png", alt: "JavaScript" },
-    { src: "/techstack/ai.png", alt: "AI" },
     ];
 </script>
 
