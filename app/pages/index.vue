@@ -1,5 +1,5 @@
 <template #head>
-      <title>Website development near me - WeBerry</title>
+      <title>Woredpress website design, development and maintenance service - WeBerry</title>
       <meta name="keywords" content="digital marketing, wordpress web development, SEO, online marketing, social media, email marketing, analytics, conversion rate optimization, e-commerce solutions, mobile app development, software development, cloud services, IT consulting, web design, graphic design">
       <meta name="description" content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
       <meta property="og:title" content="Weberry - Your Digital Growth Partner">

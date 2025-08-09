@@ -7,7 +7,6 @@ export default defineNuxtConfig({
   },
 
   devServer: {
-    port: 5000, // Change this to your desired port
     host: 'localhost', // Or '0.0.0.0' to allow external access
   },
 

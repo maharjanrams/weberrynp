@@ -17,9 +17,9 @@
 
             <!-- Action Buttons -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-                <button class="bg-gray-800 text-white rounded-full shadow-md hover:bg-gray-700 transition duration-300 ease-in-out text-xl font-medium btn-2xl px-12 py-4">
+                <NuxtLink to="/#contact" class="bg-gray-800 text-white rounded-full shadow-md hover:bg-gray-700 transition duration-300 ease-in-out text-xl font-medium btn-2xl px-12 py-4">
                     Contact Us
-                </button>
+                </NuxtLink>
             </div>
         </div>
     </section>

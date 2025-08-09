@@ -46,7 +46,7 @@
     const clients = ref<Client[]>([
         {
             name: 'SewaCare',
-            text: 'SewaCare is a leading provider of home care services in Australia, dedicated to enhancing the quality of life for our clients.',
+            text: 'SewaCare is a leading provider of home care services in Australia, dedicated to enhancing the quality of life for individuals and families through compassionate and personalized care.',
             logo: '/sewa-care.png'
         },
         { 

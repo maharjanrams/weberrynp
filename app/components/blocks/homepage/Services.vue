@@ -30,13 +30,13 @@
                         is custom-built to align perfectly with your unique business objectives and help you reach your
                         aspirations.
                     </p>
-                    <a href="#" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
+                    <NuxtLink to="/services/website-design-development" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                             xmlns="http://www.w3.org/2000/svg">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                         </svg>
-                    </a>
+                    </NuxtLink>
                 </div>
 
                 <!-- Web Management Card -->
@@ -52,13 +52,13 @@
                         software updates, vigilant security monitoring, and fresh content integration. We handle the
                         technical details so you can concentrate on your core business.
                     </p>
-                    <a href="#" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
+                    <NuxtLink to="/services/website-management" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                             xmlns="http://www.w3.org/2000/svg">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                         </svg>
-                    </a>
+                    </NuxtLink>
                 </div>
 
                 <!-- Digital Marketing Card -->
@@ -73,27 +73,14 @@
                         Leverage our expertise in crafting captivating digital content across diverse industries,
                         designed to captivate your audience and inspire meaningful action.
                     </p>
-                    <a href="#" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
+                    <NuxtLink to="/services/website-management" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                             xmlns="http://www.w3.org/2000/svg">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                         </svg>
-                    </a>
+                    </NuxtLink>
                 </div>
-            </div>
-
-            <!-- Discover More Button -->
-            <div class="flex justify-center text-center mt-16">
-                <button
-                    class="mt-8 px-6 py-5 bg-gray-700 text-white font-semibold rounded-full hover:bg-berry hover:text-white transition-colors duration-300 flex items-center gap-2">
-                    Explore Our Full Range of Services
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-						<path fill-rule="evenodd"
-							d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z"
-							clip-rule="evenodd" />
-					</svg>
-                </button>
             </div>
         </div>
     </section>
