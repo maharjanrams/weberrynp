@@ -76,7 +76,7 @@
     { src: "/techstack/laravel.png", alt: "Laravel" },
 
     // Databases
-    { src: "/techstack/postgresql.svg", alt: "PostgreSQL" },
+    { src: "/techstack/postgresql.png", alt: "PostgreSQL" },
     { src: "/techstack/mongodb.svg", alt: "MongoDB" },
 
     // E-Commerce & Platforms
@@ -87,7 +87,7 @@
     { src: "/techstack/aws.png", alt: "AWS" },
     { src: "/techstack/vercel.svg", alt: "Vercel" },
     { src: "/techstack/cloudflare.png", alt: "Cloudflare" },
-    { src: "/techstack/stripe.svg", alt: "Stripe" },
+    { src: "/techstack/stripe.png", alt: "Stripe" },
     { src: "/techstack/slack.svg", alt: "Slack" },
     ];
 </script>
