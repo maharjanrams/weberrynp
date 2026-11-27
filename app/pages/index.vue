@@ -1,21 +1,27 @@
 <template #head>
-      <title>Woredpress website design, development and maintenance service - WeBerry</title>
-      <meta name="keywords" content="digital marketing, wordpress web development, SEO, online marketing, social media, email marketing, analytics, conversion rate optimization, e-commerce solutions, mobile app development, software development, cloud services, IT consulting, web design, graphic design">
-      <meta name="description" content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
-      <meta property="og:title" content="Weberry - Your Digital Growth Partner">
-      <meta property="og:description" content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
-      <meta property="og:image" content="https://weberry.com.au/images/og-image.jpg">
-      <meta property="og:url" content="https://weberry.com.au">
+      <title>WeBerry — Nepal-Based AI Technology & Agentic AI Company</title>
+      <meta name="keywords" content="AI company Nepal, AI development Kathmandu, agentic AI, support automation, voice AI, GEO, generative engine optimization, omnichannel AI, backend automation, AI personalization">
+      <meta name="description" content="WeBerry is a Nepal-based AI technology company building next-generation digital ecosystems: action-taking AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
+      <meta property="og:title" content="WeBerry — Nepal-Based AI Technology Company">
+      <meta property="og:description" content="Nepal-based AI engineering studio building agentic AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
+      <meta property="og:image" content="https://weberry.com.np/images/og-image.jpg">
+      <meta property="og:url" content="https://weberry.com.np">
       <meta name="twitter:card" content="summary_large_image">
-      <meta name="twitter:title" content="Weberry - Your Digital Growth Partner">
-      <meta name="twitter:description" content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
-      <meta name="twitter:image" content="https://weberry.com.au/images/twitter-image.jpg">
+      <meta name="twitter:title" content="WeBerry — Nepal-Based AI Technology Company">
+      <meta name="twitter:description" content="Nepal-based AI engineering studio building agentic AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
+      <meta name="twitter:image" content="https://weberry.com.np/images/twitter-image.jpg">
       <div>
             <HeaderMenu />
             <HeroBanner />
-            <AboutUs />
-            <Services />
+            <TrustStrip />
             <ClientsCarousel />
+            <Services />
+            <Process />
+            <WhyProjectsStall />
+            <Audiences />
+            <TechStack />
+            <FitCheck />
+            <CtaBand />
             <ContactUs />
             <Footer />
       </div>
@@ -24,9 +30,15 @@
 <script setup>
     import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
     import HeroBanner from "~/components/blocks/homepage/HeroBanner.vue";
-    import AboutUs from "~/components/blocks/homepage/AboutUs.vue";
+    import TrustStrip from "~/components/blocks/homepage/TrustStrip.vue";
+    import ClientsCarousel from "~/components/blocks/homepage/ClientsCarousel.vue";
+    import Process from "~/components/blocks/homepage/Process.vue";
+    import WhyProjectsStall from "~/components/blocks/homepage/WhyProjectsStall.vue";
+    import Audiences from "~/components/blocks/homepage/Audiences.vue";
+    import FitCheck from "~/components/blocks/homepage/FitCheck.vue";
+    import CtaBand from "~/components/blocks/homepage/CtaBand.vue";
     import Services from "~/components/blocks/homepage/Services.vue";
-    import ClientsCarousel from '~/components/blocks/homepage/ClientsCarousel.vue';
+    import TechStack from '~/components/blocks/global/TechStack.vue';
     import ContactUs from '~/components/blocks/homepage/ContactUs.vue';
     import Footer from '~/components/blocks/global/Footer.vue';
 </script>

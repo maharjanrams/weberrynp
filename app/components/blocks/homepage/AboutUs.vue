@@ -3,21 +3,16 @@
 		<div class="max-w-7xl flex flex-col md:flex-row items-center md:items-start gap-8">
 			<div class="w-full md:w-1/2 max-w-3xl mx-auto md:mx-0">
 				<h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-berry uppercase mb-6 sm:mb-8">
-					What inspires and motivates us
+					AI Engineering Built in Nepal
 				</h1>
 				<p class="text-lg text-gray-700 mb-4 leading-relaxed">
-					Since day one, our goal has been to deliver <i>outstanding web design solutions</i> at a fair
-					price a principle that continues to drive our growth and success.
+					Headquartered in <strong>Kathmandu, Nepal</strong>, WeBerry is an AI-first technology company building <i>intelligent digital ecosystems</i> that automate workflows, elevate customer experiences, and drive measurable growth.
 				</p>
 				<p class="text-lg text-gray-700 mb-4 leading-relaxed">
-					We understand the financial and time constraints faced by <strong>Australian businesses of every size</strong>. That's
-					why we focus on providing efficient, fully managed professional websites tailored to your specific
-					needs.
+					From autonomous support agents and 24/7 voice AI to RAG pipelines, backend automation, and modern web and mobile apps, our engineering team combines deep AI expertise with reliable product delivery.
 				</p>
 				<p class="text-lg text-gray-700 mb-4 leading-relaxed">
-					All our web design and digital marketing projects are managed locally from our Sydney office. This
-					ensures we have the insight and expertise to help your Australian business thrive and keep your
-					customers happy.
+					We partner with ambitious startups and enterprises in Nepal and around the world—delivering production-grade AI systems at competitive speed and scale.
 				</p>
 				<NuxtLink
                     to="/about-us"

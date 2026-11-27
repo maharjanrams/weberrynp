@@ -10,6 +10,7 @@
         NavigationMenuViewport,
     } from 'reka-ui';
     import { ref } from 'vue';
+    import { serviceLines } from '~/data/serviceLines';
 
     // A state variable to control the visibility of the main mobile menu
     const isMobileMenuOpen = ref(false);
@@ -66,23 +67,14 @@
                             <NavigationMenuContent
                                 class="bg-dark-bg-header data-[motion=from-start]:animate-enterFromLeft data-[motion=from-end]:animate-enterFromRight data-[motion=to-start]:animate-exitToLeft data-[motion=to-end]:animate-exitToRight absolute top-0 left-0 w-full sm:w-auto rounded-xl shadow-lg"
                             >
-                                <ul class="m-0 grid list-none gap-x-[10px] p-[22px] sm:w-[400px] sm:grid-flow-col sm:grid-rows-2">
-                                    <NavigationMenuLink as-child>
+                                <ul class="m-0 grid list-none gap-x-[10px] gap-y-[6px] p-[22px] sm:w-[620px] sm:grid-cols-2">
+                                    <NavigationMenuLink v-for="line in serviceLines" :key="line.title" as-child>
                                         <a
-                                            href="/services/website-design-development"
+                                            :href="line.cta.to"
                                             class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
                                         >
-                                            <div class="font-bold leading-[1.2]">Website Design & Development</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Design & build user-friendly, accessible websites, strong design systems & scalable web applications.</p>
-                                        </a>
-                                    </NavigationMenuLink>
-                                    <NavigationMenuLink as-child>
-                                        <a
-                                            href="/services/website-management"
-                                            class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
-                                        >
-                                            <div class="font-bold leading-[1.2]">Website Management Service</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Maintain and enhance your website with our expert management services.</p>
+                                            <div class="font-bold leading-[1.2]">{{ line.title }}</div>
+                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">{{ line.menuText }}</p>
                                         </a>
                                     </NavigationMenuLink>
                                 </ul>
@@ -123,10 +115,10 @@
                                                 <img
                                                     class="w-50 h-50 object-cover shadow-lg"
                                                     src="/contact-maps.png"
-                                                    alt="weBerry Maps"
+                                                    alt="weBerry Nepal Headquarters"
                                                 />
-                                                <div class="mt-4 mb-[7px] text-[18px] font-medium leading-[1.2] text-white">Our offices</div>
-                                                <p class="text-mauve-4 text-[14px] leading-[1.3]">We are based in Western Sydney.</p>
+                                                <div class="mt-4 mb-[7px] text-[18px] font-medium leading-[1.2] text-white">Nepal Headquarters</div>
+                                                <p class="text-mauve-4 text-[14px] leading-[1.3]">Based in Kathmandu, Nepal — building AI systems for local and global teams.</p>
                                             </a>
                                         </NavigationMenuLink>
                                     </li>
@@ -136,8 +128,8 @@
                                             href="/#contact"
                                             class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
                                         >
-                                            <div class="font-bold leading-[1.2]">South West Sydney</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Seedling St, Austral, 2179, NSW, Australia</p>
+                                            <div class="font-bold leading-[1.2]">🇳🇵 Kathmandu Office</div>
+                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Kathmandu, Nepal</p>
                                         </a>
                                     </NavigationMenuLink>
                                     <NavigationMenuLink as-child>
@@ -145,8 +137,8 @@
                                             href="/#contact"
                                             class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
                                         >
-                                            <div class="font-bold leading-[1.2]">Inner Western Sydney</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Delit Pl, Doonside, 2767, NSW, Australia</p>
+                                            <div class="font-bold leading-[1.2]">Email Us</div>
+                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">hello@weberry.com.np</p>
                                         </a>
                                     </NavigationMenuLink>
                                     <NavigationMenuLink as-child>
@@ -154,8 +146,8 @@
                                             href="/#contact"
                                             class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
                                         >
-                                            <div class="font-bold leading-[1.2]">North West Sydney</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Oban St, Schofields, 2762, NSW, Australia</p>
+                                            <div class="font-bold leading-[1.2]">Global AI Delivery</div>
+                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Partnering with startups &amp; enterprises worldwide</p>
                                         </a>
                                     </NavigationMenuLink>
                                 </ul>
@@ -231,14 +223,13 @@
                         <Transition
                             enter-active-class="duration-300 ease-out"
                             enter-from-class="opacity-0 max-h-0"
-                            enter-to-class="opacity-100 max-h-40"
+                            enter-to-class="opacity-100 max-h-96"
                             leave-active-class="duration-300 ease-in"
-                            leave-from-class="opacity-100 max-h-40"
+                            leave-from-class="opacity-100 max-h-96"
                             leave-to-class="opacity-0 max-h-0"
                         >
                             <div v-if="openSubmenu === 'services'" class="flex flex-col pl-6 mt-2 gap-2 overflow-hidden transition-[max-height] duration-300">
-                                <NuxtLink @click="toggleMobileMenu" href="/services/website-design-development" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">Website Design & Development</NuxtLink>
-                                <NuxtLink @click="toggleMobileMenu" href="/services/website-management" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">Website Management Service</NuxtLink>
+                                <NuxtLink v-for="line in serviceLines" :key="line.title" @click="toggleMobileMenu" :href="line.cta.to" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">{{ line.title }}</NuxtLink>
                             </div>
                         </Transition>
                     </div>
@@ -261,15 +252,14 @@
                         <Transition
                             enter-active-class="duration-300 ease-out"
                             enter-from-class="opacity-0 max-h-0"
-                            enter-to-class="opacity-100 max-h-40"
+                            enter-to-class="opacity-100 max-h-96"
                             leave-active-class="duration-300 ease-in"
-                            leave-from-class="opacity-100 max-h-40"
+                            leave-from-class="opacity-100 max-h-96"
                             leave-to-class="opacity-0 max-h-0"
                         >
                             <div v-if="openSubmenu === 'contact'" class="flex flex-col pl-6 mt-2 gap-2 overflow-hidden transition-[max-height] duration-300">
-                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">South West Sydney</NuxtLink>
-                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">Inner Western Sydney</NuxtLink>
-                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">North West Sydney</NuxtLink>
+                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">🇳🇵 Kathmandu, Nepal</NuxtLink>
+                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">hello@weberry.com.np</NuxtLink>
                             </div>
                         </Transition>
                     </div>

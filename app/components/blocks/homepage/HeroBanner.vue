@@ -3,30 +3,34 @@
         class="flex flex-col items-center justify-center min-h-screen py-8 px-4 sm:px-6 lg:px-8 bg-gray-50 font-inter -mt-[90px]"
         style="background-image: url('/hero-3.jpg'); background-size: cover; background-position: center;"
     >
-        <!-- Main Content -->
-        <div class="group max-w-4xl w-full text-center bg-white/20 rounded-xl p-8 shadow-lg transition-all duration-500 ease-in-out hover:bg-white/35">
-            <!-- Main Heading -->
-            <h1 class="text-5xl uppercase sm:text-5xl lg:text-8xl font-bold text-white mt-5 mb-4 transition-colors duration-500 ease-in-out group-hover:text-gray-800">
-                Crafting Web Solutions
-            </h1>
-
-            <!-- Sub-heading/Description -->
-            <p class="text-base sm:text-lg text-gray-300 mb-8 max-w-2xl mx-auto transition-colors duration-500 ease-in-out group-hover:gray-">
-                From Sydney, weBerry is your <span class="font-bold">local</span> go-to digital agency for cutting-edge web development, with a strong focus on WordPress solutions.
+        <div class="group max-w-6xl w-full text-center bg-black/45 rounded-xl px-6 py-10 sm:px-12 shadow-lg backdrop-blur-sm">
+            <p class="text-sm sm:text-base font-semibold uppercase tracking-[0.25em] text-white/80 mb-5">
+                AI engineering studio · Kathmandu, Nepal
             </p>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-                <NuxtLink to="/#contact" class="bg-gray-800 text-white rounded-full shadow-md hover:bg-gray-700 transition duration-300 ease-in-out text-xl font-medium btn-2xl px-12 py-4">
-                    Contact Us
+            <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white leading-tight mb-6">
+                AI that takes action,<br class="hidden sm:block" />
+                <span class="text-purple-berry">not just conversation.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-gray-200 mb-3 max-w-3xl mx-auto">
+                We build action-taking support agents, voice AI and backend automation that run in production, and the web and mobile apps around them.
+            </p>
+            <p class="text-sm sm:text-base text-gray-300 mb-10 max-w-3xl mx-auto">
+                For startups, growing businesses and enterprises in Nepal and around the world.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <NuxtLink to="/#contact" class="bg-purple-berry text-white rounded-full shadow-md hover:bg-purple-berry-hover transition duration-300 text-lg font-semibold px-10 py-4">
+                    Contact us
+                </NuxtLink>
+                <NuxtLink to="/#services" class="border-2 border-white text-white rounded-full hover:bg-white hover:text-gray-900 transition duration-300 text-lg font-semibold px-10 py-4">
+                    See what we build
                 </NuxtLink>
             </div>
         </div>
     </section>
 </template>
-
-<style scoped>
-</style>
 
 <script setup lang="ts">
 </script>

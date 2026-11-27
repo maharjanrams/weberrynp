@@ -1,19 +1,19 @@
 <template #head>
-      <title>Woredpress website design, development and maintenance service - WeBerry</title>
-      <meta name="keywords" content="digital marketing, wordpress web development, SEO, online marketing, social media, email marketing, analytics, conversion rate optimization, e-commerce solutions, mobile app development, software development, cloud services, IT consulting, web design, graphic design">
-      <meta name="description" content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
-      <meta property="og:title" content="Weberry - Your Digital Growth Partner">
-      <meta property="og:description" content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
-      <meta property="og:image" content="https://weberry.com.au/images/og-image.jpg">
-      <meta property="og:url" content="https://weberry.com.au">
+      <title>About WeBerry — Nepal-Based AI Technology Company</title>
+      <meta name="keywords" content="AI company Nepal, AI development Kathmandu, agentic AI Nepal, voice AI, RAG systems, backend automation, Nepal tech company">
+      <meta name="description" content="WeBerry is a Nepal-based AI technology company headquartered in Kathmandu. We engineer next-generation digital ecosystems powered by AI agents, voice AI, omnichannel automation, and backend intelligence.">
+      <meta property="og:title" content="WeBerry — Nepal-Based AI Technology Company">
+      <meta property="og:description" content="Headquartered in Kathmandu, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
+      <meta property="og:image" content="https://weberry.com.np/images/og-image.jpg">
+      <meta property="og:url" content="https://weberry.com.np">
       <meta name="twitter:card" content="summary_large_image">
-      <meta name="twitter:title" content="Weberry - Your Digital Growth Partner">
-      <meta name="twitter:description" content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
-      <meta name="twitter:image" content="https://weberry.com.au/images/twitter-image.jpg">
+      <meta name="twitter:title" content="WeBerry — Nepal-Based AI Technology Company">
+      <meta name="twitter:description" content="Headquartered in Kathmandu, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
+      <meta name="twitter:image" content="https://weberry.com.np/images/twitter-image.jpg">
       <div>
             <HeaderMenu />
             <HeroInnerBanner
-                heading="Your Digital Growth Partner"
+                heading="Nepal's AI Engineering Studio"
                 background="/hero-4.jpeg" 
             />
             <section class="w-full flex justify-center p-8 md:p-16">
@@ -23,21 +23,16 @@
                             About Us
                         </h1>
                         <p class="text-xl text-gray-700 mb-4 leading-relaxed">
-                            Since day one, our goal has been to deliver <i>outstanding web design solutions</i> at a fair
-                            price a principle that continues to drive our growth and success.
+                            WeBerry is a <strong>Nepal-based AI technology company</strong> headquartered in Kathmandu, specializing in AI-powered digital ecosystems. Our mission is to deliver <i>intelligent, action-taking software</i> that transforms how businesses operate and engage with their customers.
                         </p>
                         <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-                            We understand the financial and time constraints faced by <strong>Australian businesses of every size</strong>. That's
-                            why we focus on providing efficient, fully managed professional websites tailored to your specific
-                            needs.
+                            From our engineering hub in <strong>Kathmandu, Nepal</strong>, we partner with startups and enterprises locally and worldwide. We don't just build static websites—we engineer production AI systems powered by autonomous support agents, voice AI, omnichannel integration, RAG pipelines, and backend automation.
                         </p>
                         <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-                            All our web design and digital marketing projects are managed locally from our Sydney office. This
-                            ensures we have the insight and expertise to help your Australian business thrive and keep your
-                            customers happy.
+                            Our Nepal engineering team combines deep AI/ML expertise, full-stack product architecture, and agile delivery—enabling businesses to ship world-class AI solutions with speed and cost efficiency.
                         </p>
                         <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-                            We are passionate about helping businesses grow online, and we believe that a strong digital presence is key to success in today's market.
+                            Whether you're launching your first AI workflow in Nepal or scaling an enterprise platform globally, we believe intelligent automation and thoughtful engineering are the keys to sustainable growth.
                         </p>
                     </div>
                     <div class="w-full md:w-1/2 flex justify-center">
@@ -45,39 +40,95 @@
                     </div>
                 </div>
             </section>
-            <section class="w-full flex justify-center p-8 md:p-16">
-                <div class="max-w-7xl flex flex-col md:flex-row items-center md:items-start gap-8">
-                    <div class="w-full max-w-3xl mx-auto md:mx-0">
-                        <div class="text-center mb-8">
-                            <Icon name="heroicons:chat-bubble-left-ellipsis" class="flex-shrink-0 w-16 h-16 text-purple-berry mb-4" />
-                            <h3 class="text-5xl font-extrabold text-berry uppercase mb-6 sm:mb-8">What Our Clients Say</h3>
-                            <div class="text-center">
-                                <p class="mt-2 text-xl text-gray-600">
-                                    We take pride in our work and the relationships we build with our clients. Here's what some of them have to say about their experience with Weberry:
+
+            <!-- Locations Section -->
+            <section class="w-full flex justify-center p-8 md:p-16 bg-gray-50">
+                <div class="max-w-7xl w-full">
+                    <div class="text-center mb-12">
+                        <h2 class="text-5xl font-extrabold text-berry uppercase mb-4">Our Nepal Headquarters</h2>
+                        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                            Engineered in Kathmandu, Nepal — delivering production AI systems for local and global businesses
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-12">
+                        <!-- Nepal Office -->
+                        <div class="bg-white p-8 rounded-lg shadow-md border-l-4 border-purple-berry">
+                            <div class="text-4xl mb-4">🇳🇵</div>
+                            <h3 class="text-3xl font-bold text-berry mb-4">Kathmandu HQ</h3>
+                            <div class="space-y-3 text-gray-700">
+                                <p class="text-lg">
+                                    <strong>Location:</strong><br>
+                                    Kathmandu, Nepal
+                                </p>
+                                <p class="text-lg">
+                                    <strong>Email:</strong><br>
+                                    hello@weberry.com.np
+                                </p>
+                                <p class="text-lg">
+                                    <strong>Focus:</strong><br>
+                                    AI agents, LLM/RAG engineering, voice &amp; omnichannel AI, backend automation, and full-stack product delivery
                                 </p>
                             </div>
                         </div>
-                        <div
-                            class="flex flex-col items-center space-y-8 bg-white p-10 rounded-lg shadow-md transition-shadow hover:shadow-lg"
-                        >
-                            <div class="mt-6 space-y-4">
-                                <blockquote class="text-gray-600 italic">
-                                    "Weberry transformed our online presence. Their team is professional, responsive, and truly understands our needs. Our website has never looked better!"
-                                </blockquote>
-                                <p class="text-gray-800 font-semibold">- Annie S., Managing Director - SewaCare</p>
-                                <blockquote class="text-gray-600 italic">
-                                    "The Weberry team exceeded our expectations. They delivered a stunning website that has significantly improved our customer engagement. Highly recommend!"
-                                </blockquote>
-                                <p class="text-gray-800 font-semibold">- Mark T., Marketing Director - HappyHeartSydney ❤️</p>
-                                <blockquote class="text-gray-600 italic">
-                                    "Working with Weberry was a game-changer for our business. Their expertise in web design and digital marketing helped us reach new heights. Their support is exceptional!"
-                                </blockquote>
-                                <p class="text-gray-800 font-semibold">- Emily R., E-commerce Manager - BagsOfJoy</p>
+
+                        <!-- Global Delivery -->
+                        <div class="bg-white p-8 rounded-lg shadow-md">
+                            <div class="text-4xl mb-4">🌏</div>
+                            <h3 class="text-3xl font-bold text-berry mb-4">Global AI Delivery</h3>
+                            <div class="space-y-3 text-gray-700">
+                                <p class="text-lg">
+                                    <strong>Coverage:</strong><br>
+                                    Nepal, Asia-Pacific &amp; Worldwide
+                                </p>
+                                <p class="text-lg">
+                                    <strong>Collaboration:</strong><br>
+                                    Direct engineering access, async &amp; real-time overlap across time zones
+                                </p>
+                                <p class="text-lg">
+                                    <strong>Architecture:</strong><br>
+                                    Private AI infrastructure, API integrations, and scalable cloud deployments
+                                </p>
+                                <p class="text-gray-600 mt-4">
+                                    From our Kathmandu base, we partner seamlessly with international teams—combining dedicated AI engineers with transparent communication and rapid iteration.
+                                </p>
                             </div>
                         </div>
                     </div>
+
+                    <!-- Why This Structure -->
+                    <div class="mt-12 bg-gradient-to-r from-purple-berry to-indigo-600 text-white p-8 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-4">The WeBerry Advantage</h3>
+                        <ul class="grid md:grid-cols-3 gap-6">
+                            <li class="flex items-start">
+                                <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />
+                                <span><strong>AI-First Engineering:</strong> Built around LLMs, agents, and automation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />
+                                <span><strong>24/7 AI Operations:</strong> Always-on support and automated workflows</span>
+                            </li>
+                            <li class="flex items-start">
+                                <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />
+                                <span><strong>Cost Efficiency:</strong> High-impact engineering at competitive rates</span>
+                            </li>
+                            <li class="flex items-start">
+                                <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />
+                                <span><strong>Nepal Tech Talent:</strong> Dedicated engineers in Kathmandu</span>
+                            </li>
+                            <li class="flex items-start">
+                                <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />
+                                <span><strong>Direct Access:</strong> Work directly with the builders shipping your product</span>
+                            </li>
+                            <li class="flex items-start">
+                                <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />
+                                <span><strong>Rapid Scaling:</strong> Flexible AI &amp; full-stack capacity on demand</span>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </section>
+
             <TechStack />
             <ContactUs />
             <Footer />

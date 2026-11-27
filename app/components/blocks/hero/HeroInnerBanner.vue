@@ -8,7 +8,7 @@
         }"
     >
         <!-- Main Content -->
-        <div class="relative group max-w-4xl w-full text-center rounded-xl px-8 py-1 transition-all duration-500 ease-in-out z[1]">
+        <div class="relative group max-w-7xl w-full text-center rounded-xl px-8 py-1 transition-all duration-500 ease-in-out z[1]">
             <!-- Main Heading -->
             <h1 class="text-5xl uppercase sm:text-5xl lg:text-6xl font-bold text-white mt-10 mb-4 transition-colors duration-500 ease-in-out">
                 {{ heading }}

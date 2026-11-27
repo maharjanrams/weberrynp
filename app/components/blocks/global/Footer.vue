@@ -2,7 +2,7 @@
     <footer class="text-gray-900 py-8 px-4 sm:px-6 lg:px-8 rounded-xl m-4 shadow-md">
         <div class="container mx-auto text-center">
             <p class="text-sm">
-                &copy; {{ currentYear }} weBerry. All rights reserved.
+                &copy; {{ currentYear }} Weberry Nepal Pty. Ltd. — Kathmandu, Nepal. All rights reserved.
             </p>
         </div>
     </footer>

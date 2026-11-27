@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="360" viewBox="0 0 700 360">
+  <g fill="none" stroke="#4b2380">
+    <rect x="8" y="8" width="684" height="344" rx="14" stroke-width="8"/>
+    <rect x="22" y="22" width="656" height="316" rx="8" stroke-width="2.5"/>
+  </g>
+  <g fill="#4b2380" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="350" y="120" font-size="50" font-weight="700" letter-spacing="1">Weberry Nepal Pvt. Ltd.</text>
+    <line x1="70" y1="150" x2="630" y2="150" stroke="#4b2380" stroke-width="3"/>
+    <text x="350" y="220" font-size="40" font-weight="700" letter-spacing="3">Lalitpur, Nepal</text>
+    <text x="350" y="290" font-size="26" letter-spacing="2">Reg. No.: 624772268</text>
+  </g>
+</svg>

@@ -1,84 +1,41 @@
 <template>
-    <section class="py-16 bg-gray-100 m-4">
+    <section id="services" class="py-16 bg-gray-100 m-4 rounded-xl">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center mb-12">
-                <h2 class="text-6xl font-extrabold text-berry mb-2 tracking-tight">
-                    OUR EXPERTISE
+            <div class="max-w-3xl mb-12">
+                <p class="text-sm font-semibold uppercase tracking-[0.25em] text-berry mb-3">What we build</p>
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-gray-900 tracking-tight mb-4">
+                    <span class="block text-8xl sm:text-9xl lg:text-[11rem] font-black leading-none text-purple-berry">6</span>
+                    service lines, one team
                 </h2>
-                <p class="text-xl font-semibold text-gray-700 mb-8">
-                    TAILORED SOLUTIONS FOR YOU
-                </p>
-                <p class="max-w-3xl mx-auto text-gray-600 text-lg leading-relaxed">
-                    Whether your goal is to boost sales, expand your customer base, or establish a strong digital
-                    footprint for your brand, we're here to help you achieve tangible outcomes.
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    From a first idea to a system running in production. Start with one service or bring us in across the whole product.
                 </p>
             </div>
 
-            <!-- Service Cards Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mt-12">
-                <!-- Web Design Card -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div
-                    class="flex flex-col items-center text-center p-8 bg-white rounded-xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
-                    <div class="mb-6">
-                        <!-- Icon for Web Design - Replaced with nuxt-icon -->
-                        <Icon name="heroicons:computer-desktop" class="w-16 h-16 text-purple-berry" />
+                    v-for="(service, i) in services"
+                    :key="service.title"
+                    class="flex flex-col p-8 bg-white rounded-xl shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+                >
+                    <div class="flex items-start justify-between mb-4">
+                        <span class="text-7xl sm:text-8xl font-black leading-none text-purple-berry">{{ String(i + 1).padStart(2, '0') }}</span>
+                        <Icon :name="service.icon" class="w-9 h-9 text-purple-berry" />
                     </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4 uppercase">Web Design & Development</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed">
-                        We craft intuitive, high-performing websites designed to deliver measurable results. Each site
-                        is custom-built to align perfectly with your unique business objectives and help you reach your
-                        aspirations.
-                    </p>
-                    <NuxtLink to="/services/website-design-development" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                        </svg>
-                    </NuxtLink>
-                </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">{{ service.title }}</h3>
+                    <p class="text-gray-600 leading-relaxed mb-5">{{ service.text }}</p>
 
-                <!-- Web Management Card -->
-                <div
-                    class="flex flex-col items-center text-center p-8 bg-white rounded-xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
-                    <div class="mb-6">
-                        <!-- Icon for Web Management - Replaced with nuxt-icon -->
-                        <Icon name="heroicons:cog-8-tooth" class="w-16 h-16 text-purple-berry" />
-                    </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4 uppercase">Website Maintenance & Growth</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed">
-                        Ensure your website runs smoothly with our comprehensive management services, including routine
-                        software updates, vigilant security monitoring, and fresh content integration. We handle the
-                        technical details so you can concentrate on your core business.
-                    </p>
-                    <NuxtLink to="/services/website-management" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                        </svg>
-                    </NuxtLink>
-                </div>
+                    <ul v-if="service.links" class="mb-6 space-y-1.5 grow">
+                        <li v-for="link in service.links" :key="link.to">
+                            <NuxtLink :to="link.to" class="text-sm font-semibold text-gray-700 hover:text-berry transition-colors">
+                                {{ link.label }} &rarr;
+                            </NuxtLink>
+                        </li>
+                    </ul>
+                    <div v-else class="grow" />
 
-                <!-- Digital Marketing Card -->
-                <div
-                    class="flex flex-col items-center text-center p-8 bg-white rounded-xl shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl">
-                    <div class="mb-6">
-                        <!-- Icon for Digital Marketing - Replaced with nuxt-icon -->
-                        <Icon name="heroicons:chart-bar" class="w-16 h-16 text-purple-berry" />
-                    </div>
-                    <h3 class="text-2xl font-bold text-gray-900 mb-4 uppercase">Results-Driven Digital Marketing</h3>
-                    <p class="text-gray-600 mb-6 leading-relaxed">
-                        Leverage our expertise in crafting captivating digital content across diverse industries,
-                        designed to captivate your audience and inspire meaningful action.
-                    </p>
-                    <NuxtLink to="/services/website-management" class="text-gray-800 hover:text-berry-600 transition-colors duration-300">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                        </svg>
+                    <NuxtLink :to="service.cta.to" class="font-semibold text-gray-900 hover:text-berry transition-colors">
+                        {{ service.cta.label }} &rarr;
                     </NuxtLink>
                 </div>
             </div>
@@ -87,12 +44,5 @@
 </template>
 
 <script setup lang="ts">
-// No specific script logic needed for this static component
+import { serviceLines as services } from '~/data/serviceLines';
 </script>
-
-<style scoped>
-/*
-  You can add any component-specific styles here if needed,
-  but Tailwind CSS handles most of the styling.
-*/
-</style>
