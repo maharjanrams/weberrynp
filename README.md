@@ -43,11 +43,25 @@ yarn generate
 
 Deployment is handled via GitHub Actions and Cloudflare Pages.
 
-You can deploy manually using the Wrangler CLI:
+Deploy the generated site to the Weberry Cloudflare Worker (static assets) with Wrangler:
 
 ```bash
-yarn wrangler pages deploy .output/public
+npx wrangler login      # first time only
+yarn deploy             # nuxt generate, then wrangler deploy
+yarn deploy:preview     # uploads a new version without making it live
 ```
+
+The contact form posts to `/api/contact` (see `worker/index.ts`), which emails the enquiry to `hello@weberry.com.np`. One-time setup:
+
+```bash
+npx wrangler secret put TURNSTILE_SECRET            # Cloudflare Turnstile secret key for the site
+NUXT_PUBLIC_TURNSTILE_SITE_KEY=<site key> yarn deploy   # the site key is baked in when the site is generated
+```
+
+Without the site key, the build uses Cloudflare's test key, which only works for local development.
+The sender address in `wrangler.jsonc` must be on a domain set up for sending with Cloudflare Email Service.
+
+The Worker name and asset folder are set in `wrangler.jsonc`. The `name` must match the existing Worker in the Cloudflare dashboard.
 
 ## 🧾 Tech Stack
 

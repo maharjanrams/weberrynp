@@ -10,6 +10,8 @@
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
+    "deploy": "nuxt generate && wrangler deploy",
+    "deploy:preview": "nuxt generate && wrangler versions upload",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
   },

@@ -63,7 +63,7 @@
                                 </p>
                                 <p class="text-lg">
                                     <strong>Email:</strong><br>
-                                    hello@weberry.com.np
+                                    <ObfuscatedEmail link />
                                 </p>
                                 <p class="text-lg">
                                     <strong>Focus:</strong><br>

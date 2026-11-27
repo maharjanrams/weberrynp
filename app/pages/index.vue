@@ -14,7 +14,6 @@
             <HeaderMenu />
             <HeroBanner />
             <TrustStrip />
-            <ClientsCarousel />
             <Services />
             <Process />
             <WhyProjectsStall />
@@ -31,7 +30,6 @@
     import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
     import HeroBanner from "~/components/blocks/homepage/HeroBanner.vue";
     import TrustStrip from "~/components/blocks/homepage/TrustStrip.vue";
-    import ClientsCarousel from "~/components/blocks/homepage/ClientsCarousel.vue";
     import Process from "~/components/blocks/homepage/Process.vue";
     import WhyProjectsStall from "~/components/blocks/homepage/WhyProjectsStall.vue";
     import Audiences from "~/components/blocks/homepage/Audiences.vue";

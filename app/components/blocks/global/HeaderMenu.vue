@@ -138,7 +138,7 @@
                                             class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
                                         >
                                             <div class="font-bold leading-[1.2]">Email Us</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">hello@weberry.com.np</p>
+                                            <p class="mt-[5px] leading-[1.4] text-mauve-4"><ObfuscatedEmail /></p>
                                         </a>
                                     </NavigationMenuLink>
                                     <NavigationMenuLink as-child>
@@ -259,7 +259,7 @@
                         >
                             <div v-if="openSubmenu === 'contact'" class="flex flex-col pl-6 mt-2 gap-2 overflow-hidden transition-[max-height] duration-300">
                                 <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">🇳🇵 Kathmandu, Nepal</NuxtLink>
-                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">hello@weberry.com.np</NuxtLink>
+                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20"><ObfuscatedEmail /></NuxtLink>
                             </div>
                         </Transition>
                     </div>

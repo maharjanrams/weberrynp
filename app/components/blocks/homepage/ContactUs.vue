@@ -13,40 +13,42 @@
                 <!-- Contact Info -->
                 <div class="space-y-1 mb-8">
                     <p class="text-lg font-semibold mt-6">EMAIL</p>
-                    <p class="text-xl font-bold">hello@weberry.com.np</p>
+                    <p class="text-xl font-bold"><ObfuscatedEmail link /></p>
                 </div>
             </div>
 
             <!-- Right Section: Contact Form -->
             <div>
-                <form
-                    action="https://docs.google.com/forms/d/e/1FAIpQLSeE4pYkbs5WGILmOyz8qu_A3HaB86Vd7EQw97gAbGVqJOJpNA/formResponse"
-                    method="POST" class="space-y-6" @submit.prevent="handleFormSubmission">
+                <form class="space-y-6" @submit.prevent="handleFormSubmission">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <input type="text" name="entry.83887215" v-model="form.fullName" placeholder="Full Name"
+                        <input type="text" v-model="form.fullName" placeholder="Full Name"
                             class="w-full p-4 bg-transparent border-2 border-white rounded-lg placeholder-white text-white focus:outline-none focus:border-berry-200"
                             required />
-                        <input type="text" name="entry.1597131838" v-model="form.businessName"
+                        <input type="text" v-model="form.businessName"
                             placeholder="Business Name"
                             class="w-full p-4 bg-transparent border-2 border-white rounded-lg placeholder-white text-white focus:outline-none focus:border-berry-200" />
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <input type="email" name="entry.1489088299" v-model="form.email" placeholder="Email"
+                        <input type="email" v-model="form.email" placeholder="Email"
                             class="w-full p-4 bg-transparent border-2 border-white rounded-lg placeholder-white text-white focus:outline-none focus:border-berry-200"
                             required />
-                        <input type="tel" name="entry.666084382" v-model="form.mobile" placeholder="Mobile"
+                        <input type="tel" v-model="form.mobile" placeholder="Mobile"
                             class="w-full p-4 bg-transparent border-2 border-white rounded-lg placeholder-white text-white focus:outline-none focus:border-berry-200" />
                     </div>
                     <div>
-                        <textarea name="entry.2081758880" v-model="form.projectDetails"
+                        <textarea v-model="form.projectDetails"
                             placeholder="Tell us about your project" rows="5"
                             class="w-full p-4 bg-transparent border-2 border-white rounded-lg placeholder-white text-white focus:outline-none focus:border-berry-200 resize-y"
                             required></textarea>
                     </div>
+                    <TurnstileWidget :reset-key="turnstileReset" @token="turnstileToken = $event" />
+                    <!-- Honeypot: hidden from people, filled in by bots -->
+                    <input type="text" v-model="form.website" tabindex="-1" autocomplete="off" aria-hidden="true"
+                        class="absolute -left-[9999px] h-0 w-0 opacity-0" />
                     <div class="text-right">
-                        <button type="submit"
-                            class="px-10 py-4 bg-purple-berry text-white font-semibold rounded-full shadow-lg hover:bg-berry transition-colors duration-300 focus:outline-none focus:ring-4 focus:ring-white/50">
-                            Submit
+                        <button type="submit" :disabled="isSending"
+                            class="px-10 py-4 bg-purple-berry text-white font-semibold rounded-full shadow-lg hover:bg-berry transition-colors duration-300 focus:outline-none focus:ring-4 focus:ring-white/50 disabled:opacity-60">
+                            {{ isSending ? 'Sending…' : 'Submit' }}
                         </button>
                     </div>
                     <!-- Message Display -->
@@ -63,68 +65,62 @@
 <script setup lang="ts">
     import { ref } from 'vue';
 
-    const form = ref({
+    const emptyForm = () => ({
         fullName: '',
         businessName: '',
         email: '',
         mobile: '',
         projectDetails: '',
+        website: '', // honeypot
     });
+
+    const form = ref(emptyForm());
+    const isSending = ref(false);
+    const turnstileToken = ref<string | null>(null);
+    const turnstileReset = ref(0);
 
     const message = ref({
         text: '',
         type: '', // 'success' or 'error'
     });
 
-    const handleFormSubmission = async (event: Event) => {
-        const target = event.target as HTMLFormElement;
-        const formData = new FormData(target);
+    const showMessage = (text: string, type: 'success' | 'error') => {
+        message.value = { text, type };
+        // Hide the message after 1 minute
+        setTimeout(() => {
+            message.value = { text: '', type: '' };
+        }, 60000);
+    };
 
-        const params = new URLSearchParams();
-        for (const pair of formData.entries()) {
-            params.append(pair[0], pair[1] as string);
-        }
-
-        // Clear previous message
+    const handleFormSubmission = async () => {
         message.value = { text: '', type: '' };
+        if (!turnstileToken.value) {
+            showMessage('Please tick the box to show you are human.', 'error');
+            return;
+        }
+        isSending.value = true;
 
         try {
-            await fetch(target.action, {
-                method: target.method,
-                body: params,
-                mode: 'no-cors',
+            const response = await fetch('/api/contact', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ...form.value, turnstileToken: turnstileToken.value }),
             });
+            const result = await response.json().catch(() => ({}));
 
-            // Assume success if no network error occurred (due to 'no-cors')
-            message.value = {
-                text: 'Your message has been sent! We will get back to you soon.',
-                type: 'success',
-            };
+            if (!response.ok) {
+                showMessage(result.error || 'An error occurred while sending your message. Please try again.', 'error');
+                return;
+            }
 
-            // Clear the form fields after successful submission
-            form.value = {
-                fullName: '',
-                businessName: '',
-                email: '',
-                mobile: '',
-                projectDetails: '',
-            };
-
-            // Hide message after 1 minute (60000 milliseconds)
-            setTimeout(() => {
-                message.value = { text: '', type: '' };
-            }, 60000);
-
+            showMessage('Your message has been sent! We will get back to you soon.', 'success');
+            form.value = emptyForm();
         } catch (error) {
             console.error('Error submitting form:', error);
-            message.value = {
-                text: 'An error occurred while sending your message. Please try again.',
-                type: 'error',
-            };
-            // Also hide error message after 1 minute
-            setTimeout(() => {
-                message.value = { text: '', type: '' };
-            }, 60000);
+            showMessage('An error occurred while sending your message. Please try again.', 'error');
+        } finally {
+            isSending.value = false;
+            turnstileReset.value++;
         }
     };
 </script>
