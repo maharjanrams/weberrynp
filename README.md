@@ -55,10 +55,10 @@ The contact form posts to `/api/contact` (see `worker/index.ts`), which emails t
 
 ```bash
 npx wrangler secret put TURNSTILE_SECRET            # Cloudflare Turnstile secret key for the site
-NUXT_PUBLIC_TURNSTILE_SITE_KEY=<site key> yarn deploy   # the site key is baked in when the site is generated
+yarn deploy
 ```
 
-Without the site key, the build uses Cloudflare's test key, which only works for local development.
+The Turnstile site key is set in `nuxt.config.ts` (it is public). Set `NUXT_PUBLIC_TURNSTILE_SITE_KEY` to use a different one. The secret must come from the same Turnstile widget as the site key.
 The sender address in `wrangler.jsonc` must be on a domain set up for sending with Cloudflare Email Service.
 
 The Worker name and asset folder are set in `wrangler.jsonc`. The `name` must match the existing Worker in the Cloudflare dashboard.

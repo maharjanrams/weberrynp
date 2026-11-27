@@ -10,7 +10,7 @@
       <meta name="twitter:title" content="WeBerry — Nepal-Based AI Technology Company">
       <meta name="twitter:description" content="Nepal-based AI engineering studio building agentic AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
       <meta name="twitter:image" content="https://weberry.com.np/images/twitter-image.jpg">
-      <div>
+      <div class="overflow-x-clip">
             <HeaderMenu />
             <HeroBanner />
             <TrustStrip />

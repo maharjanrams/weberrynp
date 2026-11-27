@@ -22,9 +22,9 @@ export default defineNuxtConfig({
   ],
   runtimeConfig: {
     public: {
-      // Cloudflare Turnstile site key (public). Set NUXT_PUBLIC_TURNSTILE_SITE_KEY when generating for production.
-      // The default is Cloudflare's always-pass TEST key, so local development works without a real widget.
-      turnstileSiteKey: '1x00000000000000000000AA',
+      // Cloudflare Turnstile site key (public, safe to commit). NUXT_PUBLIC_TURNSTILE_SITE_KEY overrides it.
+      // For local testing without hostnames set up, Cloudflare's always-pass test key is 1x00000000000000000000AA.
+      turnstileSiteKey: '0x4AAAAAAGAdVp4iNOhIkdlS',
     },
   },
   ssr: true

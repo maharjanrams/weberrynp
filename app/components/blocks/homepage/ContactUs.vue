@@ -3,10 +3,10 @@
         <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
             <!-- Left Section: Heading and Contact Info -->
             <div class="text-white">
-                <h2 class="text-7xl font-bold mb-2">
+                <h2 class="text-4xl sm:text-6xl lg:text-7xl font-bold mb-2">
                     READY TO CONNECT<span>?</span>
                 </h2>
-                <h2 class="text-5xl font-bold mb-8 leading-tight">
+                <h2 class="text-3xl sm:text-5xl font-bold mb-8 leading-tight">
                     LET'S CHAT!
                 </h2>
 
