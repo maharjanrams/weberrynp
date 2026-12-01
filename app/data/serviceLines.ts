@@ -56,8 +56,8 @@ export const serviceLines: ServiceLine[] = [
     {
         icon: 'heroicons:user-group',
         title: 'Team as a Service',
-        text: 'Add engineers from our Kathmandu team to yours, working in your tools and your hours, without the cost of hiring.',
-        menuText: 'Kathmandu engineers working as part of your team.',
+        text: 'Add engineers from our Lalitpur team to yours, working in your tools and your hours, without the cost of hiring.',
+        menuText: 'Lalitpur engineers working as part of your team.',
         links: null,
         cta: { to: '/#contact', label: 'Talk about your team' },
     },

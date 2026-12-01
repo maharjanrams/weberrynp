@@ -6,13 +6,13 @@
 					AI Engineering Built in Nepal
 				</h1>
 				<p class="text-lg text-gray-700 mb-4 leading-relaxed">
-					Headquartered in <strong>Kathmandu, Nepal</strong>, WeBerry is an AI-first technology company building <i>intelligent digital ecosystems</i> that automate workflows, elevate customer experiences, and drive measurable growth.
+					Headquartered in <strong>Lalitpur, Nepal</strong>, WeBerry is an AI-first technology company building <i>intelligent digital ecosystems</i> that automate workflows, elevate customer experiences, and drive measurable growth.
 				</p>
 				<p class="text-lg text-gray-700 mb-4 leading-relaxed">
 					From autonomous support agents and 24/7 voice AI to RAG pipelines, backend automation, and modern web and mobile apps, our engineering team combines deep AI expertise with reliable product delivery.
 				</p>
 				<p class="text-lg text-gray-700 mb-4 leading-relaxed">
-					We partner with ambitious startups and enterprises in Nepal and around the world—delivering production-grade AI systems at competitive speed and scale.
+					We partner with ambitious startups and enterprises across Nepal—delivering production-grade AI systems at competitive speed and scale.
 				</p>
 				<NuxtLink
                     to="/about-us"

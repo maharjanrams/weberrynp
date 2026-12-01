@@ -1,14 +1,14 @@
 <template #head>
       <title>About WeBerry — Nepal-Based AI Technology Company</title>
-      <meta name="keywords" content="AI company Nepal, AI development Kathmandu, agentic AI Nepal, voice AI, RAG systems, backend automation, Nepal tech company">
-      <meta name="description" content="WeBerry is a Nepal-based AI technology company headquartered in Kathmandu. We engineer next-generation digital ecosystems powered by AI agents, voice AI, omnichannel automation, and backend intelligence.">
+      <meta name="keywords" content="AI company Nepal, AI development Lalitpur, agentic AI Nepal, voice AI, RAG systems, backend automation, Nepal tech company">
+      <meta name="description" content="WeBerry is a Nepal-based AI technology company headquartered in Lalitpur. We engineer next-generation digital ecosystems powered by AI agents, voice AI, omnichannel automation, and backend intelligence.">
       <meta property="og:title" content="WeBerry — Nepal-Based AI Technology Company">
-      <meta property="og:description" content="Headquartered in Kathmandu, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
+      <meta property="og:description" content="Headquartered in Lalitpur, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
       <meta property="og:image" content="https://weberry.com.np/images/og-image.jpg">
       <meta property="og:url" content="https://weberry.com.np">
       <meta name="twitter:card" content="summary_large_image">
       <meta name="twitter:title" content="WeBerry — Nepal-Based AI Technology Company">
-      <meta name="twitter:description" content="Headquartered in Kathmandu, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
+      <meta name="twitter:description" content="Headquartered in Lalitpur, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
       <meta name="twitter:image" content="https://weberry.com.np/images/twitter-image.jpg">
       <div>
             <HeaderMenu />
@@ -23,16 +23,16 @@
                             About Us
                         </h1>
                         <p class="text-xl text-gray-700 mb-4 leading-relaxed">
-                            WeBerry is a <strong>Nepal-based AI technology company</strong> headquartered in Kathmandu, specializing in AI-powered digital ecosystems. Our mission is to deliver <i>intelligent, action-taking software</i> that transforms how businesses operate and engage with their customers.
+                            WeBerry is a <strong>Nepal-based AI technology company</strong> headquartered in Lalitpur, specializing in AI-powered digital ecosystems. Our mission is to deliver <i>intelligent, action-taking software</i> that transforms how businesses operate and engage with their customers.
                         </p>
                         <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-                            From our engineering hub in <strong>Kathmandu, Nepal</strong>, we partner with startups and enterprises locally and worldwide. We don't just build static websites—we engineer production AI systems powered by autonomous support agents, voice AI, omnichannel integration, RAG pipelines, and backend automation.
+                            From our engineering hub in <strong>Lalitpur, Nepal</strong>, we partner with startups and enterprises across Nepal. We don't just build static websites—we engineer production AI systems powered by autonomous support agents, voice AI, omnichannel integration, RAG pipelines, and backend automation.
                         </p>
                         <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-                            Our Nepal engineering team combines deep AI/ML expertise, full-stack product architecture, and agile delivery—enabling businesses to ship world-class AI solutions with speed and cost efficiency.
+                            Our Nepal engineering team combines deep AI/ML expertise, full-stack product architecture, and agile delivery—enabling Nepali businesses to ship world-class AI solutions with speed and cost efficiency.
                         </p>
                         <p class="text-lg text-gray-700 mb-4 leading-relaxed">
-                            Whether you're launching your first AI workflow in Nepal or scaling an enterprise platform globally, we believe intelligent automation and thoughtful engineering are the keys to sustainable growth.
+                            Whether you're launching your first AI workflow in Nepal or scaling an enterprise platform across the country, we believe intelligent automation and thoughtful engineering are the keys to sustainable growth.
                         </p>
                     </div>
                     <div class="w-full md:w-1/2 flex justify-center">
@@ -47,7 +47,7 @@
                     <div class="text-center mb-12">
                         <h2 class="text-5xl font-extrabold text-berry uppercase mb-4">Our Nepal Headquarters</h2>
                         <p class="text-xl text-gray-600 max-w-2xl mx-auto">
-                            Engineered in Kathmandu, Nepal — delivering production AI systems for local and global businesses
+                            Engineered in Lalitpur, Nepal — delivering production AI systems for businesses across Nepal
                         </p>
                     </div>
 
@@ -55,11 +55,11 @@
                         <!-- Nepal Office -->
                         <div class="bg-white p-8 rounded-lg shadow-md border-l-4 border-purple-berry">
                             <div class="text-4xl mb-4">🇳🇵</div>
-                            <h3 class="text-3xl font-bold text-berry mb-4">Kathmandu HQ</h3>
+                            <h3 class="text-3xl font-bold text-berry mb-4">Lalitpur HQ</h3>
                             <div class="space-y-3 text-gray-700">
                                 <p class="text-lg">
                                     <strong>Location:</strong><br>
-                                    Kathmandu, Nepal
+                                    Lalitpur, Nepal
                                 </p>
                                 <p class="text-lg">
                                     <strong>Email:</strong><br>
@@ -72,25 +72,25 @@
                             </div>
                         </div>
 
-                        <!-- Global Delivery -->
+                        <!-- Nepal Delivery -->
                         <div class="bg-white p-8 rounded-lg shadow-md">
-                            <div class="text-4xl mb-4">🌏</div>
-                            <h3 class="text-3xl font-bold text-berry mb-4">Global AI Delivery</h3>
+                            <div class="text-4xl mb-4">🇳🇵</div>
+                            <h3 class="text-3xl font-bold text-berry mb-4">AI Delivery Across Nepal</h3>
                             <div class="space-y-3 text-gray-700">
                                 <p class="text-lg">
                                     <strong>Coverage:</strong><br>
-                                    Nepal, Asia-Pacific &amp; Worldwide
+                                    Lalitpur Valley &amp; all of Nepal
                                 </p>
                                 <p class="text-lg">
                                     <strong>Collaboration:</strong><br>
-                                    Direct engineering access, async &amp; real-time overlap across time zones
+                                    Direct engineering access, in-person meetings and same-time-zone collaboration
                                 </p>
                                 <p class="text-lg">
                                     <strong>Architecture:</strong><br>
                                     Private AI infrastructure, API integrations, and scalable cloud deployments
                                 </p>
                                 <p class="text-gray-600 mt-4">
-                                    From our Kathmandu base, we partner seamlessly with international teams—combining dedicated AI engineers with transparent communication and rapid iteration.
+                                    From our Lalitpur base, we partner closely with Nepali teams—combining dedicated AI engineers with transparent communication and rapid iteration.
                                 </p>
                             </div>
                         </div>
@@ -114,7 +114,7 @@
                             </li>
                             <li class="flex items-start">
                                 <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />
-                                <span><strong>Nepal Tech Talent:</strong> Dedicated engineers in Kathmandu</span>
+                                <span><strong>Nepal Tech Talent:</strong> Dedicated engineers in Lalitpur</span>
                             </li>
                             <li class="flex items-start">
                                 <Icon name="heroicons:check-circle" class="w-6 h-6 mr-3 mt-1 flex-shrink-0" />

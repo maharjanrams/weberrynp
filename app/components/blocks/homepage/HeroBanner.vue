@@ -5,7 +5,7 @@
     >
         <div class="group max-w-6xl w-full text-center bg-black/45 rounded-xl px-6 py-10 sm:px-12 shadow-lg backdrop-blur-sm">
             <p class="text-sm sm:text-base font-semibold uppercase tracking-[0.25em] text-white/80 mb-5">
-                AI engineering studio · Kathmandu, Nepal
+                AI engineering studio · Lalitpur, Nepal
             </p>
 
             <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold text-white leading-tight mb-6">
@@ -17,7 +17,7 @@
                 We build action-taking support agents, voice AI and backend automation that run in production, and the web and mobile apps around them.
             </p>
             <p class="text-sm sm:text-base text-gray-300 mb-10 max-w-3xl mx-auto">
-                For startups, growing businesses and enterprises in Nepal and around the world.
+                Your local AI partner for startups, growing businesses and enterprises across Nepal.
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">

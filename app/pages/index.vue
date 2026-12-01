@@ -1,6 +1,6 @@
 <template #head>
       <title>WeBerry — Nepal-Based AI Technology & Agentic AI Company</title>
-      <meta name="keywords" content="AI company Nepal, AI development Kathmandu, agentic AI, support automation, voice AI, GEO, generative engine optimization, omnichannel AI, backend automation, AI personalization">
+      <meta name="keywords" content="AI company Nepal, AI development Lalitpur, agentic AI, support automation, voice AI, GEO, generative engine optimization, omnichannel AI, backend automation, AI personalization">
       <meta name="description" content="WeBerry is a Nepal-based AI technology company building next-generation digital ecosystems: action-taking AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
       <meta property="og:title" content="WeBerry — Nepal-Based AI Technology Company">
       <meta property="og:description" content="Nepal-based AI engineering studio building agentic AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">

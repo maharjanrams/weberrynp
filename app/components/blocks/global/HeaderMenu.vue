@@ -118,7 +118,7 @@
                                                     alt="weBerry Nepal Headquarters"
                                                 />
                                                 <div class="mt-4 mb-[7px] text-[18px] font-medium leading-[1.2] text-white">Nepal Headquarters</div>
-                                                <p class="text-mauve-4 text-[14px] leading-[1.3]">Based in Kathmandu, Nepal — building AI systems for local and global teams.</p>
+                                                <p class="text-mauve-4 text-[14px] leading-[1.3]">Based in Lalitpur, Nepal — your local AI &amp; software engineering partner.</p>
                                             </a>
                                         </NavigationMenuLink>
                                     </li>
@@ -128,8 +128,8 @@
                                             href="/#contact"
                                             class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
                                         >
-                                            <div class="font-bold leading-[1.2]">🇳🇵 Kathmandu Office</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Kathmandu, Nepal</p>
+                                            <div class="font-bold leading-[1.2]">🇳🇵 Lalitpur Office</div>
+                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Lalitpur, Nepal</p>
                                         </a>
                                     </NavigationMenuLink>
                                     <NavigationMenuLink as-child>
@@ -146,8 +146,8 @@
                                             href="/#contact"
                                             class="block w-full h-full select-none rounded-[6px] p-3 text-[14px] leading-none no-underline outline-none transition-colors hover:bg-dark-hover-bg focus:shadow-[0_0_0_2px] focus:shadow-purple-berry text-white"
                                         >
-                                            <div class="font-bold leading-[1.2]">Global AI Delivery</div>
-                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Partnering with startups &amp; enterprises worldwide</p>
+                                            <div class="font-bold leading-[1.2]">Serving All of Nepal</div>
+                                            <p class="mt-[5px] leading-[1.4] text-mauve-4">Partnering with startups, businesses &amp; enterprises across Nepal</p>
                                         </a>
                                     </NavigationMenuLink>
                                 </ul>
@@ -258,7 +258,7 @@
                             leave-to-class="opacity-0 max-h-0"
                         >
                             <div v-if="openSubmenu === 'contact'" class="flex flex-col pl-6 mt-2 gap-2 overflow-hidden transition-[max-height] duration-300">
-                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">🇳🇵 Kathmandu, Nepal</NuxtLink>
+                                <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20">🇳🇵 Lalitpur, Nepal</NuxtLink>
                                 <NuxtLink @click="toggleMobileMenu" href="/#contact" class="py-2 px-4 text-sm rounded-lg hover:bg-purple-berry/20"><ObfuscatedEmail /></NuxtLink>
                             </div>
                         </Transition>

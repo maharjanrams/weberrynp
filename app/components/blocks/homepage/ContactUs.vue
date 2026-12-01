@@ -11,8 +11,14 @@
                 </h2>
 
                 <!-- Contact Info -->
+                <div class="space-y-1 mb-6">
+                    <p class="text-lg font-semibold mt-6">LOCATION</p>
+                    <p class="text-xl font-bold">🇳🇵 Lalitpur, Nepal</p>
+                    <p class="text-sm text-gray-300">Serving businesses across Nepal</p>
+                </div>
+
                 <div class="space-y-1 mb-8">
-                    <p class="text-lg font-semibold mt-6">EMAIL</p>
+                    <p class="text-lg font-semibold">EMAIL</p>
                     <p class="text-xl font-bold"><ObfuscatedEmail link /></p>
                 </div>
             </div>

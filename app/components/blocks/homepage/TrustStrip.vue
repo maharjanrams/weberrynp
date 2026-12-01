@@ -12,8 +12,8 @@
 
 <script setup lang="ts">
 const items = [
-    { icon: 'heroicons:map-pin', title: 'Based in Kathmandu', text: 'Our engineering team works from Nepal' },
-    { icon: 'heroicons:globe-alt', title: 'Clients worldwide', text: 'From Nepal to Australia and beyond' },
+    { icon: 'heroicons:map-pin', title: 'Based in Lalitpur', text: 'Our engineering team works from Nepal' },
+    { icon: 'heroicons:building-office-2', title: 'Serving Nepal', text: 'Startups, businesses and enterprises across Nepal' },
     { icon: 'heroicons:sparkles', title: 'AI-first', text: 'Agents, voice, RAG and automation are our daily work' },
     { icon: 'heroicons:rocket-launch', title: 'Built for production', text: 'We ship systems that keep running after launch' },
 ];
