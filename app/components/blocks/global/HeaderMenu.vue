@@ -81,6 +81,16 @@
                             </NavigationMenuContent>
                         </NavigationMenuItem>
 
+                        <!-- Products Link -->
+                        <NavigationMenuItem>
+                            <NavigationMenuLink
+                                class="text-white hover:bg-purple-berry/20 focus:shadow-none block select-none rounded-[4px] px-3 py-2 text-sm font-medium leading-none no-underline outline-none focus:shadow-[0_0_0_2px]"
+                                href="/#products"
+                            >
+                                Products
+                            </NavigationMenuLink>
+                        </NavigationMenuItem>
+
                         <!-- About Us Link -->
                         <NavigationMenuItem>
                             <NavigationMenuLink
@@ -233,6 +243,9 @@
                             </div>
                         </Transition>
                     </div>
+
+                    <!-- Products Link -->
+                    <NuxtLink @click="toggleMobileMenu" href="/#products" class="py-2 px-4 rounded-lg hover:bg-purple-berry/20">Products</NuxtLink>
 
                     <!-- About Us Link (remains a single link) -->
                     <NuxtLink @click="toggleMobileMenu" href="/about-us" class="py-2 px-4 rounded-lg hover:bg-purple-berry/20">About Us</NuxtLink>

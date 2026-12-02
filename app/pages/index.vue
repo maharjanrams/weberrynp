@@ -15,6 +15,7 @@
             <HeroBanner />
             <TrustStrip />
             <Services />
+            <ProductsShowcase />
             <Process />
             <WhyProjectsStall />
             <Audiences />
@@ -36,6 +37,7 @@
     import FitCheck from "~/components/blocks/homepage/FitCheck.vue";
     import CtaBand from "~/components/blocks/homepage/CtaBand.vue";
     import Services from "~/components/blocks/homepage/Services.vue";
+    import ProductsShowcase from "~/components/blocks/homepage/ProductsShowcase.vue";
     import TechStack from '~/components/blocks/global/TechStack.vue';
     import ContactUs from '~/components/blocks/homepage/ContactUs.vue';
     import Footer from '~/components/blocks/global/Footer.vue';

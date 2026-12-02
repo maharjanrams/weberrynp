@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.59 17.60 150.68 150.68" width="32" height="32">
+  <defs>
+    <linearGradient id="opailo-g" gradientUnits="userSpaceOnUse" x1="51.85" y1="108.43" x2="119.98" y2="93.48">
+      <stop offset="0.2" stop-color="#676BBD"/>
+      <stop offset="0.25" stop-color="#766BB2"/>
+      <stop offset="0.3" stop-color="#8A6BA2"/>
+      <stop offset="0.35" stop-color="#A16B91"/>
+      <stop offset="0.4" stop-color="#B06B85"/>
+      <stop offset="0.45" stop-color="#B56B82"/>
+      <stop offset="0.5" stop-color="#C46A75"/>
+      <stop offset="0.55" stop-color="#DB6963"/>
+      <stop offset="0.6" stop-color="#F16850"/>
+      <stop offset="0.65" stop-color="#FE6746"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#opailo-g)" fill-rule="evenodd" d="M65.92 81.53A30.36 30.36 0 1 0 75.89 126.97A7.50 7.50 0 0 1 87.14 126.25A46.39 46.39 0 1 0 76.44 77.47A7.50 7.50 0 0 1 65.92 81.53ZM34.15 108.43a17.70 17.70 0 1 0 35.40 0a17.70 17.70 0 1 0 -35.40 0ZM91.86 93.48a28.12 28.12 0 1 0 56.24 0a28.12 28.12 0 1 0 -56.24 0Z"/>
+</svg>
