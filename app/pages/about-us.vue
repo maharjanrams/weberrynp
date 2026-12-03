@@ -1,15 +1,4 @@
-<template #head>
-      <title>About WeBerry — Nepal-Based AI Technology Company</title>
-      <meta name="keywords" content="AI company Nepal, AI development Lalitpur, agentic AI Nepal, voice AI, RAG systems, backend automation, Nepal tech company">
-      <meta name="description" content="WeBerry is a Nepal-based AI technology company headquartered in Lalitpur. We engineer next-generation digital ecosystems powered by AI agents, voice AI, omnichannel automation, and backend intelligence.">
-      <meta property="og:title" content="WeBerry — Nepal-Based AI Technology Company">
-      <meta property="og:description" content="Headquartered in Lalitpur, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
-      <meta property="og:image" content="https://weberry.com.np/images/og-image.jpg">
-      <meta property="og:url" content="https://weberry.com.np">
-      <meta name="twitter:card" content="summary_large_image">
-      <meta name="twitter:title" content="WeBerry — Nepal-Based AI Technology Company">
-      <meta name="twitter:description" content="Headquartered in Lalitpur, Nepal, WeBerry builds intelligent digital ecosystems powered by agentic AI, voice automation, and scalable engineering.">
-      <meta name="twitter:image" content="https://weberry.com.np/images/twitter-image.jpg">
+<template>
       <div>
             <HeaderMenu />
             <HeroInnerBanner
@@ -141,4 +130,30 @@
     import TechStack from "~/components/blocks/global/TechStack.vue";
     import ContactUs from '~/components/blocks/homepage/ContactUs.vue';
     import Footer from '~/components/blocks/global/Footer.vue';
+
+    usePageSeo({
+        title: 'About WeBerry — Lalitpur, Nepal AI Engineering Studio',
+        description: 'Headquartered in Lalitpur, Nepal, WeBerry is an AI-focused software company building autonomous support agents, voice AI, backend automation, and web/mobile products for Nepal.',
+        keywords: 'about WeBerry, AI company Lalitpur, Nepal software engineering studio, Weberry Nepal Pvt Ltd, agentic AI Nepal',
+        path: '/about-us',
+        schema: {
+            '@context': 'https://schema.org',
+            '@type': 'AboutPage',
+            name: 'About WeBerry',
+            url: 'https://weberry.com.np/about-us',
+            mainEntity: {
+                '@type': 'Organization',
+                name: 'WeBerry (Weberry Nepal Pvt. Ltd.)',
+                url: 'https://weberry.com.np',
+                location: {
+                    '@type': 'Place',
+                    address: {
+                        '@type': 'PostalAddress',
+                        addressLocality: 'Lalitpur',
+                        addressCountry: 'NP',
+                    },
+                },
+            },
+        },
+    });
 </script>

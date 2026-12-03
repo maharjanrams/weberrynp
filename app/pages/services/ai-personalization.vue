@@ -1,9 +1,4 @@
-<template #head>
-    <title>AI-Enhanced UX & Personalization - WeBerry</title>
-    <meta name="keywords"
-        content="AI personalization, semantic search, conversational commerce, dynamic content, AI shopping assistant, real-time translation, adaptive UX">
-    <meta name="description"
-        content="Transform static websites into adaptive experiences. Semantic search, AI shopping assistants, dynamic content, and real-time personalization that converts visitors into customers.">
+<template>
     <div>
         <HeaderMenu />
         <HeroInnerBanner
@@ -218,4 +213,19 @@
 import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
 import HeroInnerBanner from "~/components/blocks/hero/HeroInnerBanner.vue";
 import Footer from '~/components/blocks/global/Footer.vue';
+
+usePageSeo({
+    title: 'AI-Enhanced UX & Personalization — WeBerry Nepal',
+    description: 'Transform static websites into adaptive experiences with semantic vector search, AI shopping assistants, dynamic content, and real-time personalization.',
+    keywords: 'AI personalization, semantic search, conversational commerce, dynamic content, AI shopping assistant, adaptive UX, Nepal',
+    path: '/services/ai-personalization',
+    schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'AI-Enhanced UX & Personalization',
+        provider: { '@type': 'Organization', name: 'WeBerry', url: 'https://weberry.com.np' },
+        areaServed: 'NP',
+        url: 'https://weberry.com.np/services/ai-personalization',
+    },
+});
 </script>

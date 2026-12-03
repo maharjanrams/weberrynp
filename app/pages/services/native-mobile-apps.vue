@@ -1,9 +1,4 @@
-<template #head>
-    <title>Native iOS & Android App Development - WeBerry</title>
-    <meta name="keywords"
-        content="native iOS app development, Android app development, app store submission, React Native, Swift, Kotlin, mobile app development, app store optimization">
-    <meta name="description"
-        content="End-to-end native iOS and Android app development from concept to app store submission. AI-integrated, production-ready mobile apps with expert app store guidance.">
+<template>
     <div>
         <HeaderMenu />
         <HeroInnerBanner
@@ -381,4 +376,19 @@
 import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
 import HeroInnerBanner from "~/components/blocks/hero/HeroInnerBanner.vue";
 import Footer from '~/components/blocks/global/Footer.vue';
+
+usePageSeo({
+    title: 'Native iOS & Android App Development — WeBerry Nepal',
+    description: 'End-to-end iOS and Android mobile app development in Nepal, from concept to App Store and Google Play launch with AI built in.',
+    keywords: 'mobile app development Nepal, iOS app development, Android app development, React Native, Swift, Kotlin, Lalitpur',
+    path: '/services/native-mobile-apps',
+    schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Native iOS & Android App Development',
+        provider: { '@type': 'Organization', name: 'WeBerry', url: 'https://weberry.com.np' },
+        areaServed: 'NP',
+        url: 'https://weberry.com.np/services/native-mobile-apps',
+    },
+});
 </script>

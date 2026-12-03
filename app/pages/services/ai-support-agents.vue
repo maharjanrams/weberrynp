@@ -1,9 +1,4 @@
-<template #head>
-    <title>AI Support Agents & Agentic AI - WeBerry</title>
-    <meta name="keywords"
-        content="AI support agents, agentic AI, customer service automation, RAG chatbots, conversational AI, transactional AI, support automation">
-    <meta name="description"
-        content="Deploy action-taking AI support agents that process refunds, check orders, book appointments, and handle transactions automatically. Beyond chatbots—true agentic intelligence.">
+<template>
     <div>
         <HeaderMenu />
         <HeroInnerBanner
@@ -176,4 +171,19 @@
 import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
 import HeroInnerBanner from "~/components/blocks/hero/HeroInnerBanner.vue";
 import Footer from '~/components/blocks/global/Footer.vue';
+
+usePageSeo({
+    title: 'AI Support Agents & Agentic AI — WeBerry Nepal',
+    description: 'Deploy action-taking AI support agents trained on your data to resolve tickets, check orders, book appointments, and handle transactions automatically.',
+    keywords: 'AI support agents, agentic AI, customer service automation, RAG chatbots, conversational AI, support automation, Nepal',
+    path: '/services/ai-support-agents',
+    schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'AI Support Agents & Agentic AI',
+        provider: { '@type': 'Organization', name: 'WeBerry', url: 'https://weberry.com.np' },
+        areaServed: 'NP',
+        url: 'https://weberry.com.np/services/ai-support-agents',
+    },
+});
 </script>

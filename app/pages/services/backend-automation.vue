@@ -1,9 +1,4 @@
-<template #head>
-    <title>Backend AI Automation & Ops - WeBerry</title>
-    <meta name="keywords"
-        content="backend automation, AI workflow automation, CRM enrichment, ticket triage, private AI, compliance, PII redaction">
-    <meta name="description"
-        content="Eliminate manual bottlenecks with AI-powered backend automation. Automated triage, CRM enrichment, ticket routing, and compliant private AI infrastructure for sensitive data.">
+<template>
     <div>
         <HeaderMenu />
         <HeroInnerBanner
@@ -209,4 +204,19 @@
 import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
 import HeroInnerBanner from "~/components/blocks/hero/HeroInnerBanner.vue";
 import Footer from '~/components/blocks/global/Footer.vue';
+
+usePageSeo({
+    title: 'Backend AI Automation & Ops — WeBerry Nepal',
+    description: 'Eliminate manual bottlenecks with AI-powered backend automation: automated ticket triage, CRM enrichment, routing, and private AI infrastructure.',
+    keywords: 'backend automation, AI workflow automation, CRM enrichment, ticket triage, private AI, Nepal',
+    path: '/services/backend-automation',
+    schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Backend AI Automation & Ops',
+        provider: { '@type': 'Organization', name: 'WeBerry', url: 'https://weberry.com.np' },
+        areaServed: 'NP',
+        url: 'https://weberry.com.np/services/backend-automation',
+    },
+});
 </script>

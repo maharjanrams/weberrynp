@@ -1,9 +1,4 @@
-<template #head>
-    <title>Website maintenance and wordpress support service - WeBerry</title>
-    <meta name="keywords"
-        content="digital marketing, wordpress web development, SEO, online marketing, social media, email marketing, analytics, conversion rate optimization, e-commerce solutions, mobile app development, software development, cloud services, IT consulting, web design, graphic design">
-    <meta name="description"
-        content="Weberry is your digital growth partner, offering a wide range of services including digital marketing, web development, SEO, branding, and more. Let us help you grow your online presence and achieve your business goals.">
+<template>
     <div>
         <HeaderMenu />
         <HeroInnerBanner
@@ -140,4 +135,19 @@
     import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
     import HeroInnerBanner from "~/components/blocks/hero/HeroInnerBanner.vue";
     import Footer from '~/components/blocks/global/Footer.vue';
+
+    usePageSeo({
+        title: 'Website Management & Ongoing Support — WeBerry Nepal',
+        description: 'Ongoing website maintenance, security updates, backups, performance optimization, and technical support for businesses across Nepal.',
+        keywords: 'website management Nepal, website maintenance Lalitpur, WordPress support Nepal, web security, site performance',
+        path: '/services/website-management',
+        schema: {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: 'Website Management & Ongoing Support',
+            provider: { '@type': 'Organization', name: 'WeBerry', url: 'https://weberry.com.np' },
+            areaServed: 'NP',
+            url: 'https://weberry.com.np/services/website-management',
+        },
+    });
 </script>

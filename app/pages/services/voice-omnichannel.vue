@@ -1,9 +1,4 @@
-<template #head>
-    <title>Voice AI & Omnichannel Integration - WeBerry</title>
-    <meta name="keywords"
-        content="voice AI, AI receptionist, phone automation, omnichannel AI, WhatsApp business, SMS automation, customer context">
-    <meta name="description"
-        content="Deploy 24/7 AI receptionists that answer calls, qualify leads, and book appointments. Unified context flows across web, WhatsApp, SMS, email, and social—keeping customers connected.">
+<template>
     <div>
         <HeaderMenu />
         <HeroInnerBanner
@@ -173,4 +168,19 @@
 import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
 import HeroInnerBanner from "~/components/blocks/hero/HeroInnerBanner.vue";
 import Footer from '~/components/blocks/global/Footer.vue';
+
+usePageSeo({
+    title: 'Voice AI & Omnichannel Integration — WeBerry Nepal',
+    description: 'Deploy 24/7 AI receptionists that answer calls, qualify leads, and book appointments—plus unified messaging across web, WhatsApp, SMS, email, and social.',
+    keywords: 'voice AI, AI receptionist, phone automation, omnichannel AI, WhatsApp automation, SMS automation, Nepal',
+    path: '/services/voice-omnichannel',
+    schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'Voice AI & Omnichannel Integration',
+        provider: { '@type': 'Organization', name: 'WeBerry', url: 'https://weberry.com.np' },
+        areaServed: 'NP',
+        url: 'https://weberry.com.np/services/voice-omnichannel',
+    },
+});
 </script>

@@ -1,9 +1,4 @@
-<template #head>
-    <title>AI Discoverability (GEO) & LLM Optimization - WeBerry</title>
-    <meta name="keywords"
-        content="AI discoverability, GEO, generative engine optimization, llms.txt, schema.org, ChatGPT optimization, Perplexity AI, Google AI Overviews">
-    <meta name="description"
-        content="Optimize your brand for AI search engines. Structured data, llms.txt architecture, and strategic content placement ensure ChatGPT, Perplexity, and Claude cite your business.">
+<template>
     <div>
         <HeaderMenu />
         <HeroInnerBanner
@@ -191,4 +186,19 @@
 import HeaderMenu from '~/components/blocks/global/HeaderMenu.vue';
 import HeroInnerBanner from "~/components/blocks/hero/HeroInnerBanner.vue";
 import Footer from '~/components/blocks/global/Footer.vue';
+
+usePageSeo({
+    title: 'AI Discoverability (GEO) & LLM Optimization — WeBerry Nepal',
+    description: 'Optimize your brand for AI search engines with structured data, Schema.org markup, and llms.txt architecture so ChatGPT, Perplexity, and Google AI Overviews cite your business.',
+    keywords: 'AI discoverability, GEO, generative engine optimization, llms.txt, schema.org, ChatGPT optimization, Perplexity AI, Google AI Overviews, Nepal',
+    path: '/services/ai-discoverability',
+    schema: {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: 'AI Discoverability (GEO) & LLM Optimization',
+        provider: { '@type': 'Organization', name: 'WeBerry', url: 'https://weberry.com.np' },
+        areaServed: 'NP',
+        url: 'https://weberry.com.np/services/ai-discoverability',
+    },
+});
 </script>

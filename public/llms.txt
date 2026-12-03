@@ -1,0 +1,25 @@
+# WeBerry (Weberry Nepal Pvt. Ltd.)
+
+> Nepal-based AI engineering and software development company headquartered in Lalitpur, Nepal.
+
+WeBerry builds production-ready AI systems—action-taking support agents, 24/7 voice AI, omnichannel messaging, and backend workflow automation—alongside custom web applications, eCommerce stores, and iOS/Android mobile apps for startups, growing businesses, and enterprises across Nepal.
+
+## Core Services
+- [AI Support Agents](https://weberry.com.np/services/ai-support-agents): Action-taking RAG support agents for refunds, bookings, and order workflows.
+- [Voice & Omnichannel AI](https://weberry.com.np/services/voice-omnichannel): 24/7 AI receptionists and unified web, WhatsApp, SMS, and social messaging.
+- [Backend AI Automation](https://weberry.com.np/services/backend-automation): Automated ticket triage, CRM enrichment, and private AI infrastructure.
+- [AI Personalization](https://weberry.com.np/services/ai-personalization): Semantic vector search, adaptive UX, and conversational shopping.
+- [AI Discoverability (GEO)](https://weberry.com.np/services/ai-discoverability): Structured data, Schema.org, and llms.txt optimization for AI search.
+- [Native Mobile Apps](https://weberry.com.np/services/native-mobile-apps): iOS and Android apps from concept to App Store and Google Play launch.
+- [Custom Web Development](https://weberry.com.np/services/website-design-development): Fast, accessible websites and eCommerce platforms built with Nuxt, Next.js, Vue, and Shopify.
+- [Website Management](https://weberry.com.np/services/website-management): Ongoing security updates, backups, performance tuning, and support.
+
+## Our Products
+- [SajagNepal](https://sajagnepal.com): Community-powered civic reporting platform and mobile app for Nepal (iOS & Android).
+- [Opailo](https://opailo.com): School communication hub and digital student learning portfolio platform for schools in Nepal.
+
+## Company & Contact
+- [About Us](https://weberry.com.np/about-us)
+- Location: Lalitpur, Nepal
+- Website: https://weberry.com.np
+- Email: hello@weberry.com.np

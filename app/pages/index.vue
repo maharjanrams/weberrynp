@@ -1,15 +1,4 @@
-<template #head>
-      <title>WeBerry — Nepal-Based AI Technology & Agentic AI Company</title>
-      <meta name="keywords" content="AI company Nepal, AI development Lalitpur, agentic AI, support automation, voice AI, GEO, generative engine optimization, omnichannel AI, backend automation, AI personalization">
-      <meta name="description" content="WeBerry is a Nepal-based AI technology company building next-generation digital ecosystems: action-taking AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
-      <meta property="og:title" content="WeBerry — Nepal-Based AI Technology Company">
-      <meta property="og:description" content="Nepal-based AI engineering studio building agentic AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
-      <meta property="og:image" content="https://weberry.com.np/images/og-image.jpg">
-      <meta property="og:url" content="https://weberry.com.np">
-      <meta name="twitter:card" content="summary_large_image">
-      <meta name="twitter:title" content="WeBerry — Nepal-Based AI Technology Company">
-      <meta name="twitter:description" content="Nepal-based AI engineering studio building agentic AI support agents, voice AI, omnichannel integration, AI discoverability, and backend automation.">
-      <meta name="twitter:image" content="https://weberry.com.np/images/twitter-image.jpg">
+<template>
       <div class="overflow-x-clip">
             <HeaderMenu />
             <HeroBanner />
@@ -41,4 +30,30 @@
     import TechStack from '~/components/blocks/global/TechStack.vue';
     import ContactUs from '~/components/blocks/homepage/ContactUs.vue';
     import Footer from '~/components/blocks/global/Footer.vue';
+
+    usePageSeo({
+        title: 'WeBerry — Nepal-Based AI Engineering & Software Company',
+        description: 'WeBerry is an AI-focused software engineering company in Lalitpur, Nepal. We build action-taking AI support agents, 24/7 voice AI, backend automation, web apps, and mobile apps—plus products like SajagNepal and Opailo.',
+        keywords: 'AI company Nepal, AI engineering Lalitpur, software company Kathmandu Valley, agentic AI, support automation, voice AI, mobile app development Nepal, web development Nepal, SajagNepal, Opailo',
+        path: '/',
+        ogTitle: 'WeBerry — Nepal-Based AI Engineering & Software Company',
+        ogDescription: 'Lalitpur, Nepal AI engineering studio building action-taking support agents, voice AI, backend automation, and web/mobile products.',
+        schema: {
+            '@context': 'https://schema.org',
+            '@type': 'ProfessionalService',
+            name: 'WeBerry (Weberry Nepal Pvt. Ltd.)',
+            url: 'https://weberry.com.np',
+            logo: 'https://weberry.com.np/weberry-logo.png',
+            image: 'https://weberry.com.np/og-image.png',
+            email: 'hello@weberry.com.np',
+            address: {
+                '@type': 'PostalAddress',
+                addressLocality: 'Lalitpur',
+                addressRegion: 'Bagmati',
+                addressCountry: 'NP',
+            },
+            areaServed: 'NP',
+            description: 'AI-focused software engineering company in Lalitpur, Nepal building AI agents, voice AI, backend automation, web platforms, and mobile apps.',
+        },
+    });
 </script>
