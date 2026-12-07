@@ -131,6 +131,7 @@ const products: Product[] = [
         name: 'Opailo',
         domain: 'opailo.com',
         url: 'https://opailo.com',
+        appStoreUrl: 'https://apps.apple.com/app/opailo/id6839076386',
         category: 'School Communication & Learning Portfolios',
         platforms: 'Web & Mobile App',
         logo: '/products/opailo-logo.svg',
